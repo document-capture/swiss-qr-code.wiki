@@ -14,4 +14,4 @@ The event is raised after the manual or automatic registration of a Document.
 4. The IBAN, that is included in the QR Code is search in the list of Vendor bank accounts
     * If it's found, the bank code is validated into the field "Bank code" on the purchase header record
     * If it's <ins>not</ins> found the app will try to create a new bank account with the code **QR-X** (X is replaced with an incremented integer, assuming the vendor has more than one QR IBAN)
-
+5. Finally the QR content is validated into the desired fields of the Microsoft QR bill app.
